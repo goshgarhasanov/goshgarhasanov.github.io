@@ -208,33 +208,36 @@ window.PROJECTS = [
     id: "postaz",
     title: "Postaz",
     summary: {
-      "en": "A fully offline, Postman-style desktop API client — collections, environments, history, cURL import — in Python, PySide6 and SQLite.",
-      "az": "Tam oflayn işləyən, Postman tipli masaüstü API klienti — kolleksiyalar, mühitlər, tarixçə, cURL importu — Python, PySide6 və SQLite ilə.",
-      "ru": "Полностью офлайн-клиент для API в духе Postman — коллекции, окружения, история, импорт cURL — на Python, PySide6 и SQLite.",
-      "tr": "Tamamen çevrimdışı çalışan, Postman tarzı masaüstü API istemcisi — koleksiyonlar, ortamlar, geçmiş, cURL içe aktarma — Python, PySide6 ve SQLite ile."
+      "en": "A Postman-style API client in two editions — an offline Python/PySide6 desktop app and a modern React + Node web app with collections, environments, history and cURL import.",
+      "az": "İki versiyalı, Postman tipli API klienti — oflayn Python/PySide6 masaüstü tətbiqi və kolleksiyalar, mühitlər, tarixçə və cURL importu olan müasir React + Node veb tətbiqi.",
+      "ru": "API-клиент в духе Postman в двух редакциях — офлайн-десктоп на Python/PySide6 и современное веб-приложение на React + Node с коллекциями, окружениями, историей и импортом cURL.",
+      "tr": "İki sürümlü, Postman tarzı API istemcisi — çevrimdışı Python/PySide6 masaüstü uygulaması ve koleksiyonlar, ortamlar, geçmiş ve cURL içe aktarma sunan modern React + Node web uygulaması."
     },
     description: {
-      "en": "Postaz is a lightweight alternative to Postman that works entirely offline: no account, no cloud sync and no telemetry — one app and one SQLite file on your own disk.\n\nIt sends GET, POST, PUT, PATCH, DELETE, HEAD and OPTIONS requests with Bearer, Basic or API-key auth and JSON, raw or form bodies. Requests are kept in a tree of collections, the last 200 calls can be replayed from history, environments substitute variables such as {{baseUrl}} and {{token}} when the request is sent, and a pasted cURL command becomes a ready request. Requests run on a worker thread, so the interface never freezes.\n\nIt is written in Python with PySide6 (Qt 6), has dark and light themes and is available in English, Azerbaijani and Turkish. A Windows installer is published on GitHub and installs without administrator rights.",
-      "az": "Postaz tam oflayn işləyən yüngül Postman alternatividir: hesab, bulud sinxronu və telemetriya yoxdur — öz diskinizdə bir proqram və bir SQLite faylı.\n\nGET, POST, PUT, PATCH, DELETE, HEAD və OPTIONS sorğularını Bearer, Basic və ya API açarı ilə, JSON, raw və ya form gövdəsi ilə göndərir. Sorğular kolleksiya ağacında saxlanılır, son 200 sorğunu tarixçədən təkrar göndərmək olur, mühitlər {{baseUrl}} və {{token}} kimi dəyişənləri göndərmə anında yerinə qoyur, yapışdırılan cURL əmri hazır sorğuya çevrilir. Sorğular ayrı axında işləyir, ona görə interfeys heç vaxt donmur.\n\nPython və PySide6 (Qt 6) ilə yazılıb, tünd və açıq mövzusu var, ingilis, Azərbaycan və türk dillərindədir. Windows quraşdırıcısı GitHub-da yayımlanıb və administrator hüququ olmadan quraşdırılır.",
-      "ru": "Postaz — лёгкая альтернатива Postman, работающая полностью офлайн: без аккаунта, облачной синхронизации и телеметрии — одно приложение и один файл SQLite на вашем диске.\n\nОтправляет запросы GET, POST, PUT, PATCH, DELETE, HEAD и OPTIONS с авторизацией Bearer, Basic или API-ключом и телом JSON, raw или form. Запросы хранятся в дереве коллекций, последние 200 вызовов можно повторить из истории, окружения подставляют переменные вроде {{baseUrl}} и {{token}} при отправке, а вставленная команда cURL превращается в готовый запрос. Запросы выполняются в отдельном потоке, поэтому интерфейс никогда не зависает.\n\nНаписано на Python с PySide6 (Qt 6), есть тёмная и светлая темы, интерфейс на английском, азербайджанском и турецком. Установщик для Windows опубликован на GitHub и ставится без прав администратора.",
-      "tr": "Postaz, tamamen çevrimdışı çalışan hafif bir Postman alternatifidir: hesap, bulut senkronizasyonu ve telemetri yok — kendi diskinizde tek bir uygulama ve tek bir SQLite dosyası.\n\nGET, POST, PUT, PATCH, DELETE, HEAD ve OPTIONS isteklerini Bearer, Basic ya da API anahtarıyla, JSON, raw ya da form gövdesiyle gönderir. İstekler koleksiyon ağacında saklanır, son 200 çağrı geçmişten yeniden gönderilebilir, ortamlar {{baseUrl}} ve {{token}} gibi değişkenleri gönderim anında yerine koyar, yapıştırılan cURL komutu hazır bir isteğe dönüşür. İstekler ayrı bir iş parçacığında çalışır, bu yüzden arayüz asla donmaz.\n\nPython ve PySide6 (Qt 6) ile yazıldı, koyu ve açık teması var; İngilizce, Azerbaycan Türkçesi ve Türkçe. Windows kurulum dosyası GitHub'da yayımlandı ve yönetici hakkı olmadan kurulur."
+      "en": "Postaz is a lightweight alternative to Postman that works entirely offline: no account, no cloud sync and no telemetry — one app and one SQLite file on your own disk.\n\nIt sends GET, POST, PUT, PATCH, DELETE, HEAD and OPTIONS requests with Bearer, Basic or API-key auth and JSON, raw or form bodies. Requests are kept in a tree of collections, the last 200 calls can be replayed from history, environments substitute variables such as {{baseUrl}} and {{token}} when the request is sent, and a pasted cURL command becomes a ready request. Requests run on a worker thread, so the interface never freezes.\n\nIt is written in Python with PySide6 (Qt 6), has dark and light themes and is available in English, Azerbaijani and Turkish. A Windows installer is published on GitHub and installs without administrator rights.\n\nA modern web edition now lives in the same repo: a React, Vite, Tailwind and Framer Motion front end with a Node, Express and SQLite back end. The server also proxies outbound requests, so browser CORS never gets in the way.",
+      "az": "Postaz tam oflayn işləyən yüngül Postman alternatividir: hesab, bulud sinxronu və telemetriya yoxdur — öz diskinizdə bir proqram və bir SQLite faylı.\n\nGET, POST, PUT, PATCH, DELETE, HEAD və OPTIONS sorğularını Bearer, Basic və ya API açarı ilə, JSON, raw və ya form gövdəsi ilə göndərir. Sorğular kolleksiya ağacında saxlanılır, son 200 sorğunu tarixçədən təkrar göndərmək olur, mühitlər {{baseUrl}} və {{token}} kimi dəyişənləri göndərmə anında yerinə qoyur, yapışdırılan cURL əmri hazır sorğuya çevrilir. Sorğular ayrı axında işləyir, ona görə interfeys heç vaxt donmur.\n\nPython və PySide6 (Qt 6) ilə yazılıb, tünd və açıq mövzusu var, ingilis, Azərbaycan və türk dillərindədir. Windows quraşdırıcısı GitHub-da yayımlanıb və administrator hüququ olmadan quraşdırılır.\n\nİndi eyni repozitoriyada müasir veb versiyası da var: ön tərəf React, Vite, Tailwind və Framer Motion, arxa tərəf Node, Express və SQLite ilə. Server həm də sorğuları proksi edir, ona görə brauzerin CORS məhdudiyyəti heç vaxt problem olmur.",
+      "ru": "Postaz — лёгкая альтернатива Postman, работающая полностью офлайн: без аккаунта, облачной синхронизации и телеметрии — одно приложение и один файл SQLite на вашем диске.\n\nОтправляет запросы GET, POST, PUT, PATCH, DELETE, HEAD и OPTIONS с авторизацией Bearer, Basic или API-ключом и телом JSON, raw или form. Запросы хранятся в дереве коллекций, последние 200 вызовов можно повторить из истории, окружения подставляют переменные вроде {{baseUrl}} и {{token}} при отправке, а вставленная команда cURL превращается в готовый запрос. Запросы выполняются в отдельном потоке, поэтому интерфейс никогда не зависает.\n\nНаписано на Python с PySide6 (Qt 6), есть тёмная и светлая темы, интерфейс на английском, азербайджанском и турецком. Установщик для Windows опубликован на GitHub и ставится без прав администратора.\n\nТеперь в том же репозитории есть и современная веб-версия: фронтенд на React, Vite, Tailwind и Framer Motion, бэкенд на Node, Express и SQLite. Сервер также проксирует запросы, поэтому CORS в браузере никогда не мешает.",
+      "tr": "Postaz, tamamen çevrimdışı çalışan hafif bir Postman alternatifidir: hesap, bulut senkronizasyonu ve telemetri yok — kendi diskinizde tek bir uygulama ve tek bir SQLite dosyası.\n\nGET, POST, PUT, PATCH, DELETE, HEAD ve OPTIONS isteklerini Bearer, Basic ya da API anahtarıyla, JSON, raw ya da form gövdesiyle gönderir. İstekler koleksiyon ağacında saklanır, son 200 çağrı geçmişten yeniden gönderilebilir, ortamlar {{baseUrl}} ve {{token}} gibi değişkenleri gönderim anında yerine koyar, yapıştırılan cURL komutu hazır bir isteğe dönüşür. İstekler ayrı bir iş parçacığında çalışır, bu yüzden arayüz asla donmaz.\n\nPython ve PySide6 (Qt 6) ile yazıldı, koyu ve açık teması var; İngilizce, Azerbaycan Türkçesi ve Türkçe. Windows kurulum dosyası GitHub'da yayımlandı ve yönetici hakkı olmadan kurulur.\n\nArtık aynı depoda modern bir web sürümü de var: ön yüz React, Vite, Tailwind ve Framer Motion, arka uç Node, Express ve SQLite ile. Sunucu ayrıca istekleri proxy'lediği için tarayıcı CORS'u hiçbir zaman sorun olmuyor."
     },
     year: "2026",
     role: {
-      "en": "Desktop app",
-      "az": "Masaüstü proqram",
-      "ru": "Десктопное приложение",
-      "tr": "Masaüstü uygulama"
+      "en": "Desktop + web app",
+      "az": "Masaüstü + veb tətbiqi",
+      "ru": "Десктоп + веб-приложение",
+      "tr": "Masaüstü + web uygulaması"
     },
     screenshots: [
+      "assets/projects/postaz/web.png",
       "assets/projects/postaz/request-az.png",
       "assets/projects/postaz/request-en.png"
     ],
     tags: [
+      "React",
+      "Node.js",
+      "Express",
+      "SQLite",
       "Python",
-      "PySide6",
-      "Qt 6",
-      "SQLite"
+      "PySide6"
     ],
     links: {
       "download": "https://github.com/goshgarhasanov/postaz_api_tester/releases/latest",
