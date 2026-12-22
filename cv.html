@@ -39,7 +39,7 @@ body {
   width: 210mm;
   min-height: 297mm;
   margin: 0 auto;
-  padding: 12mm 14mm;
+  padding: 10mm 14mm;
   background: #fff;
 }
 
@@ -50,14 +50,14 @@ a { color: var(--accent); text-decoration: none; }
 /* ---------- header ---------- */
 .head {
   display: grid;
-  grid-template-columns: 26mm 1fr;
-  gap: 8mm;
+  grid-template-columns: 22mm 1fr;
+  gap: 7mm;
   align-items: start;
-  padding-bottom: 5mm;
+  padding-bottom: 4mm;
   border-bottom: 1.5px solid var(--accent);
 }
 .photo {
-  width: 26mm; height: 26mm;
+  width: 22mm; height: 22mm;
   border-radius: 50%;
   object-fit: cover;
   border: 1.5px solid var(--line);
@@ -68,7 +68,7 @@ a { color: var(--accent); text-decoration: none; }
   font-size: 11pt; font-weight: 600; color: var(--accent);
 }
 .contacts {
-  margin-top: 3.5mm;
+  margin-top: 2.5mm;
   display: grid;
   grid-template-columns: repeat(2, auto);
   gap: 1mm 7mm;
@@ -81,7 +81,7 @@ a { color: var(--accent); text-decoration: none; }
 .contacts a { color: var(--accent); text-decoration: none; }
 
 /* ---------- sections ---------- */
-section { margin-top: 5.6mm; }
+section { margin-top: 3.6mm; }
 section > h2 {
   font-size: 8.6pt;
   font-weight: 700;
@@ -132,8 +132,23 @@ section > h2 {
 }
 .entry p { font-size: 9.5pt; color: var(--ink-soft); }
 
+/* ---------- bullet lists (freelance work, projects) ---------- */
+.entry ul, .proj ul { margin: .6mm 0 0; padding-left: 4.2mm; }
+.entry li, .proj li { font-size: 9.1pt; line-height: 1.42; color: var(--ink-soft); margin: .4mm 0; }
+.proj { padding-bottom: 1.8mm; margin-bottom: 1.8mm; border-bottom: 1px solid var(--line); break-inside: avoid; }
+.proj:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.proj-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+.proj h3 { font-size: 10.4pt; font-weight: 650; }
+.proj .stack { font-size: 8.8pt; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.proj-head a { font-size: 8.6pt; font-weight: 500; }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+.edu { font-size: 9.4pt; color: var(--ink-soft); }
+.edu b { color: var(--ink); font-weight: 600; }
+.edu span { color: var(--accent); font-weight: 600; }
+
 /* ---------- skills ---------- */
-.skills { display: grid; gap: 1.8mm; }
+.skills { display: grid; gap: 1mm; }
 .skill-row {
   display: grid;
   grid-template-columns: 34mm 1fr;
@@ -146,7 +161,7 @@ section > h2 {
 /* ---------- languages ---------- */
 .langs {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 3mm;
 }
 .lang {
@@ -173,111 +188,113 @@ section > h2 {
     <img class="photo" src="assets/profile.jpg" alt="Goshgar Hasanov" />
     <div>
       <h1>Goshgar Hasanov</h1>
-      <p class="role">Fullstack Developer — Web, Desktop, Mobile</p>
+      <p class="role">Python Developer — Backend &amp; AI</p>
       <div class="contacts">
         <span><b>Phone</b> &nbsp;+994 55 486 99 21</span>
         <span><b>Email</b> &nbsp;<a href="mailto:goshgarhasanov321@gmail.com">goshgarhasanov321@gmail.com</a></span>
         <span><b>Location</b> &nbsp;Baku, Azerbaijan</span>
         <span><b>GitHub</b> &nbsp;<a href="https://github.com/goshgarhasanov">github.com/goshgarhasanov</a></span>
         <span><b>Website</b> &nbsp;<a href="https://goshgarhasanov.github.io/">goshgarhasanov.github.io</a></span>
-        <span><b>Born</b> &nbsp;1997</span>
       </div>
     </div>
   </header>
 
   <section>
     <h2>Profile</h2>
-    <p class="lead">Software engineer with 15+ years of hands-on experience, writing code since 2010.
-    I build the backend in Python and Node.js, and the frontend in React, React Native and Electron.
-    I have worked across frontend, backend and automation — as a freelancer, in local companies, and
-    remotely with a team abroad for six years. What I care about most is software that is easy to use,
-    fast and reliable.</p>
+    <p class="lead">Python developer building backend products end to end: FastAPI services, Celery/Redis jobs, and AI
+    features on top: LLM integration with RAG and computer vision with OpenCV. I work AI-first, using AI
+    coding assistants daily to ship fast, and keep the result reliable with tests and code review.</p>
   </section>
 
   <section>
     <h2>Experience</h2>
-
     <article class="entry">
-      <div class="when">2019 — 2025</div>
-      <div class="role-line">
-        <h3>Gurbanov Software Company <span class="place">— Poland</span></h3>
-        <p class="what">Python Developer <span class="tag">Remote</span></p>
-      </div>
-    </article>
-
-    <article class="entry">
-      <div class="when">2017 — 2019</div>
-      <div class="role-line">
-        <h3>Robotics Company</h3>
-        <p class="what">Python Developer</p>
-      </div>
-    </article>
-
-    <article class="entry">
-      <div class="when">2015 — 2017</div>
-      <div class="role-line">
-        <h3>Sumgait Programming Center (SPM)</h3>
-        <p class="what">Python Developer</p>
-      </div>
-    </article>
-
-    <article class="entry">
-      <div class="when">2013 — 2015</div>
-      <div class="role-line">
-        <h3>Freelance</h3>
-        <p class="what">Web Developer</p>
-      </div>
-    </article>
-
-    <article class="entry">
-      <div class="when">2012 — 2013</div>
-      <div class="role-line">
-        <h3>GameHub</h3>
-        <p class="what">Frontend Developer</p>
-      </div>
-    </article>
-
-    <article class="entry">
-      <div class="when">2010 — 2012</div>
-      <div class="role-line">
-        <h3>wapusta.net</h3>
-        <p class="what">Junior PHP Developer</p>
+      <div class="when">2025 — Present</div>
+      <div>
+        <div class="role-line">
+          <h3>Freelance <span class="place">— Self-employed</span></h3>
+          <p class="what">Python Developer <span class="tag">Remote</span></p>
+        </div>
+        <ul>
+          <li>Backend systems and AI features for clients: APIs, databases, LLM integration.</li>
+          <li>Web automation with Selenium and Playwright: scraping, form filling, headless runs.</li>
+        </ul>
       </div>
     </article>
   </section>
 
   <section>
-    <h2>Education</h2>
-    <article class="entry stack">
-      <div class="when">2015 — 2019</div>
-      <div class="role-line">
-        <h3>Sumgait State University <span class="place">— Sumgait, Azerbaijan</span></h3>
-        <p class="what">Bachelor — Power Machinery Engineering</p>
+    <h2>Selected Projects</h2>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>LexAI — legal AI assistant <a href="https://github.com/goshgarhasanov/lexai-bot">github</a></h3>
+        <span class="stack">Python · RAG · Pinecone · LLM APIs</span>
       </div>
+      <ul>
+        <li>Telegram bot answering questions on Azerbaijani law, grounded in legislation via RAG (Pinecone).</li>
+        <li>Multi-provider LLM layer (Anthropic, OpenAI, Gemini) with fallback; voice input via Whisper; chat memory.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>PDKS — face-recognition attendance system</h3>
+        <span class="stack">FastAPI · OpenCV · SQLAlchemy · React</span>
+      </div>
+      <ul>
+        <li>Staff check-in for hospitals by face, fingerprint, card, PIN or passkey; each entry saved with photo + video.</li>
+        <li>YuNet + SFace face recognition (ONNX), liveness check; JWT auth, Alembic, pytest, 4-language UI.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>DefineBul — terrain anomaly analysis SaaS</h3>
+        <span class="stack">FastAPI · Celery · Redis · NumPy/SciPy</span>
+      </div>
+      <ul>
+        <li>Detects terrain anomalies from elevation data (detrending, curvature, z-scores); outputs heatmaps + KMZ.</li>
+        <li>Heavy analysis runs as Celery jobs on Redis; packaged with Docker.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>dronefind · Signatcha — computer vision &amp; deep learning</h3>
+        <span class="stack">OpenCV · PyTorch · Raspberry Pi</span>
+      </div>
+      <ul>
+        <li>dronefind: finds given people in a drone camera feed on Raspberry Pi (face embeddings, cosine match).</li>
+        <li>Signatcha: trained a PyTorch U-Net to trace pen strokes in handwriting (F1 ≈ 0.90), synthetic training data.</li>
+      </ul>
     </article>
   </section>
 
   <section>
     <h2>Technical Skills</h2>
     <div class="skills">
-      <div class="skill-row"><b>Frontend</b><span>HTML5, CSS3, JavaScript, TypeScript, React, Next.js</span></div>
-      <div class="skill-row"><b>Backend</b><span>Node.js, Python, FastAPI, Flask, Express</span></div>
-      <div class="skill-row"><b>Databases</b><span>PostgreSQL, MySQL, MongoDB, Redis, SQLite</span></div>
-      <div class="skill-row"><b>DevOps &amp; Tools</b><span>Linux, Docker, Kubernetes, AWS, Nginx, Git</span></div>
-      <div class="skill-row"><b>Desktop &amp; Mobile</b><span>C++, Qt, React Native, Electron, PyQt5, Tkinter</span></div>
-      <div class="skill-row"><b>Automation</b><span>Selenium, Playwright, headless browsers, web scraping</span></div>
+      <div class="skill-row"><b>Languages</b><span>Python (primary), SQL, JavaScript / TypeScript</span></div>
+      <div class="skill-row"><b>Backend</b><span>FastAPI, Flask, SQLAlchemy, Alembic, Pydantic, Celery, REST APIs, JWT / OAuth</span></div>
+      <div class="skill-row"><b>AI &amp; LLM</b><span>OpenAI / Anthropic / Gemini APIs, RAG, Pinecone, prompt engineering, Whisper</span></div>
+      <div class="skill-row"><b>ML &amp; Vision</b><span>PyTorch, OpenCV, ONNX models, NumPy, SciPy, scikit-image</span></div>
+      <div class="skill-row"><b>Databases</b><span>PostgreSQL, SQLite, Redis</span></div>
+      <div class="skill-row"><b>Automation</b><span>Selenium, Playwright, web scraping, headless browsers</span></div>
+      <div class="skill-row"><b>Tools</b><span>Linux, Docker, Git, pytest, Nginx, systemd</span></div>
+      <div class="skill-row"><b>AI-assisted dev</b><span>Claude Code, prompt-driven development ("vibe coding") with review and tests</span></div>
     </div>
   </section>
 
+  <div class="two">
+  <section>
+    <h2>Education</h2>
+    <p class="edu"><b>Sumgait State University</b>, 2015 — 2019<br><span>Bachelor — Power Machinery Engineering</span></p>
+  </section>
   <section>
     <h2>Languages</h2>
-    <div class="langs">
-      <div class="lang"><b>Azerbaijani</b><span>Native</span></div>
-      <div class="lang"><b>Turkish</b><span>C1 — Advanced</span></div>
-      <div class="lang"><b>Russian</b><span>B2 — Upper-int.</span></div>
-      <div class="lang"><b>English</b><span>B1 — Intermediate</span></div>
-    </div>
+    <p class="edu"><b>Azerbaijani</b> — Native &nbsp;·&nbsp; <b>Turkish</b> — C1<br><b>English</b> — B1 (Intermediate)</p>
   </section>
+  </div>
 
 </div>
 </body>
