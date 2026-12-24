@@ -16,7 +16,7 @@ window.I18N = {
     "stats.langs": "spoken languages",
 
     "exp.title": "Experience",
-    "exp.freelance.period": "2025 — Present",
+    "exp.freelance.period": "2015 — Present",
     "exp.freelance.mode": "Remote",
     "exp.freelance.company": "Freelance — Self-employed",
     "exp.freelance.role": "Python Developer",
@@ -100,7 +100,7 @@ window.I18N = {
     "stats.langs": "danışdığım dil",
 
     "exp.title": "İş Təcrübəsi",
-    "exp.freelance.period": "2025 — İndiyədək",
+    "exp.freelance.period": "2015 — İndiyədək",
     "exp.freelance.mode": "Uzaqdan",
     "exp.freelance.company": "Frilans — Fərdi",
     "exp.freelance.role": "Python Developer",
@@ -184,7 +184,7 @@ window.I18N = {
     "stats.langs": "языка, на которых говорю",
 
     "exp.title": "Опыт работы",
-    "exp.freelance.period": "2025 — н. в.",
+    "exp.freelance.period": "2015 — н. в.",
     "exp.freelance.mode": "Удалённо",
     "exp.freelance.company": "Фриланс",
     "exp.freelance.role": "Python-разработчик",
@@ -268,7 +268,7 @@ window.I18N = {
     "stats.langs": "konuştuğum dil",
 
     "exp.title": "İş Deneyimi",
-    "exp.freelance.period": "2025 — Günümüz",
+    "exp.freelance.period": "2015 — Günümüz",
     "exp.freelance.mode": "Uzaktan",
     "exp.freelance.company": "Freelance — Serbest",
     "exp.freelance.role": "Python Developer",
