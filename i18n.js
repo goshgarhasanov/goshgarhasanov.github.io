@@ -2,8 +2,8 @@ window.I18N = {
   en: {
     "a11y.skip": "Skip to content",
 
-    "hero.role": "Python Developer — Backend & AI",
-    "hero.tagline": "Python developer. I build backend services with FastAPI and add AI features to them: chatbots on LLM APIs and face recognition with OpenCV.",
+    "hero.role": "Python & Node.js Developer — Backend & AI",
+    "hero.tagline": "Backend developer working with Python and Node.js. I build REST APIs with FastAPI, Express and NestJS, admin panels with Next.js, and AI features: chatbots on LLM APIs and face recognition with OpenCV.",
     "hero.cta.contact": "Get in touch",
     "hero.cta.cv": "Download CV",
     "contact.location": "Baku, Azerbaijan",
@@ -19,7 +19,7 @@ window.I18N = {
     "exp.freelance.period": "2015 — Present",
     "exp.freelance.mode": "Remote",
     "exp.freelance.company": "Freelance — Self-employed",
-    "exp.freelance.role": "Python Developer",
+    "exp.freelance.role": "Python & Node.js Developer",
     "exp.freelance.note": "Backend systems and AI features for clients: APIs, databases, LLM integration and deployment on Linux. Web automation with Selenium and Playwright: scraping, form filling, headless runs.",
 
     "edu.title": "Education",
@@ -86,8 +86,8 @@ window.I18N = {
   az: {
     "a11y.skip": "Məzmuna keç",
 
-    "hero.role": "Python Developer — Backend və Süni İntellekt",
-    "hero.tagline": "Python developerəm. FastAPI ilə backend servisləri yazıram və onlara AI funksiyaları əlavə edirəm: LLM əsaslı çatbotlar və OpenCV ilə üz tanıma.",
+    "hero.role": "Python və Node.js Developer — Backend və Süni İntellekt",
+    "hero.tagline": "Python və Node.js ilə işləyən backend developerəm. FastAPI, Express və NestJS ilə REST API-lər, Next.js ilə admin panellər və AI funksiyaları yazıram: LLM əsaslı çatbotlar və OpenCV ilə üz tanıma.",
     "hero.cta.contact": "Əlaqə saxla",
     "hero.cta.cv": "CV-ni yüklə",
     "contact.location": "Bakı, Azərbaycan",
@@ -103,7 +103,7 @@ window.I18N = {
     "exp.freelance.period": "2015 — İndiyədək",
     "exp.freelance.mode": "Uzaqdan",
     "exp.freelance.company": "Frilans — Fərdi",
-    "exp.freelance.role": "Python Developer",
+    "exp.freelance.role": "Python və Node.js Developer",
     "exp.freelance.note": "Müştərilər üçün backend sistemləri və AI funksiyaları: API-lər, verilənlər bazaları, LLM inteqrasiyası və Linux-da yerləşdirmə. Selenium və Playwright ilə veb avtomatlaşdırma: məlumat yığımı, formaların doldurulması, headless iş.",
 
     "edu.title": "Təhsil",
@@ -170,8 +170,8 @@ window.I18N = {
   ru: {
     "a11y.skip": "Перейти к содержимому",
 
-    "hero.role": "Python-разработчик — бэкенд и ИИ",
-    "hero.tagline": "Python-разработчик. Пишу бэкенд-сервисы на FastAPI и добавляю в них ИИ-функции: чат-боты на LLM и распознавание лиц на OpenCV.",
+    "hero.role": "Python и Node.js разработчик — бэкенд и ИИ",
+    "hero.tagline": "Бэкенд-разработчик на Python и Node.js. Пишу REST API на FastAPI, Express и NestJS, админ-панели на Next.js и ИИ-функции: чат-боты на LLM и распознавание лиц на OpenCV.",
     "hero.cta.contact": "Связаться",
     "hero.cta.cv": "Скачать CV",
     "contact.location": "Баку, Азербайджан",
@@ -187,7 +187,7 @@ window.I18N = {
     "exp.freelance.period": "2015 — н. в.",
     "exp.freelance.mode": "Удалённо",
     "exp.freelance.company": "Фриланс",
-    "exp.freelance.role": "Python-разработчик",
+    "exp.freelance.role": "Python и Node.js разработчик",
     "exp.freelance.note": "Бэкенд-системы и ИИ-функции для клиентов: API, базы данных, интеграция LLM и развёртывание на Linux. Веб-автоматизация на Selenium и Playwright: сбор данных, заполнение форм, headless-режим.",
 
     "edu.title": "Образование",
@@ -254,8 +254,8 @@ window.I18N = {
   tr: {
     "a11y.skip": "İçeriğe geç",
 
-    "hero.role": "Python Developer — Backend ve Yapay Zekâ",
-    "hero.tagline": "Python developer'ım. FastAPI ile backend servisleri yazıyor, bunlara AI özellikleri ekliyorum: LLM tabanlı sohbet botları ve OpenCV ile yüz tanıma.",
+    "hero.role": "Python & Node.js Developer — Backend ve Yapay Zekâ",
+    "hero.tagline": "Python ve Node.js ile çalışan bir backend developer'ım. FastAPI, Express ve NestJS ile REST API'ler, Next.js ile yönetim panelleri ve AI özellikleri geliştiriyorum: LLM tabanlı sohbet botları ve OpenCV ile yüz tanıma.",
     "hero.cta.contact": "İletişime geç",
     "hero.cta.cv": "CV indir",
     "contact.location": "Bakü, Azerbaycan",
@@ -271,7 +271,7 @@ window.I18N = {
     "exp.freelance.period": "2015 — Günümüz",
     "exp.freelance.mode": "Uzaktan",
     "exp.freelance.company": "Freelance — Serbest",
-    "exp.freelance.role": "Python Developer",
+    "exp.freelance.role": "Python & Node.js Developer",
     "exp.freelance.note": "Müşteriler için backend sistemleri ve AI özellikleri: API'ler, veritabanları, LLM entegrasyonu ve Linux'ta dağıtım. Selenium ve Playwright ile web otomasyonu: veri toplama, form doldurma, headless çalışma.",
 
     "edu.title": "Eğitim",

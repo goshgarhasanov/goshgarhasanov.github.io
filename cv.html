@@ -30,8 +30,8 @@ html, body { margin: 0; padding: 0; background: #fff; }
 body {
   color: var(--ink);
   font-family: Inter, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  font-size: 10.2pt;
-  line-height: 1.5;
+  font-size: 9.8pt;
+  line-height: 1.45;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -80,15 +80,15 @@ a { color: var(--accent); text-decoration: none; }
 .contacts a { color: var(--accent); text-decoration: none; }
 
 /* ---------- sections ---------- */
-section { margin-top: 3.6mm; }
+section { margin-top: 3mm; }
 section > h2 {
-  font-size: 8.6pt;
+  font-size: 8.4pt;
   font-weight: 700;
   letter-spacing: .12em;
   text-transform: uppercase;
   color: var(--muted);
-  padding-bottom: 1.2mm;
-  margin-bottom: 3mm;
+  padding-bottom: 1mm;
+  margin-bottom: 2.2mm;
   border-bottom: 1px solid var(--line);
 }
 .lead { color: var(--ink-soft); }
@@ -133,7 +133,7 @@ section > h2 {
 
 /* ---------- bullet lists (freelance work, projects) ---------- */
 .entry ul, .proj ul { margin: .6mm 0 0; padding-left: 4.2mm; }
-.entry li, .proj li { font-size: 9.1pt; line-height: 1.42; color: var(--ink-soft); margin: .4mm 0; }
+.entry li, .proj li { font-size: 9pt; line-height: 1.42; color: var(--ink-soft); margin: .4mm 0; }
 .proj { padding-bottom: 1.8mm; margin-bottom: 1.8mm; border-bottom: 1px solid var(--line); break-inside: avoid; }
 .proj:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
 .proj-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
@@ -151,14 +151,23 @@ section > h2 {
 .more b { color: var(--ink); font-weight: 600; }
 .more i { font-style: normal; color: var(--accent); font-size: 8.8pt; font-weight: 500; }
 
+.page + .page { break-before: page; }
+.proj.one { padding-bottom: 1.1mm; margin-bottom: 1.1mm; }
+.proj.one p { font-size: 8.9pt; color: var(--ink-soft); margin-top: .3mm; line-height: 1.42; }
+.other { font-size: 9pt; color: var(--ink-soft); line-height: 1.5; }
+.other b { color: var(--ink); font-weight: 600; }
+
+.facts { font-size: 9pt; color: var(--ink-soft); display: grid; gap: .6mm; }
+.facts b { color: var(--ink); font-weight: 600; display: inline-block; min-width: 24mm; }
+
 /* ---------- skills ---------- */
-.skills { display: grid; gap: 1mm; }
+.skills { display: grid; gap: .7mm; }
 .skill-row {
   break-inside: avoid;
   display: grid;
-  grid-template-columns: 34mm 1fr;
-  gap: 4mm;
-  font-size: 9.5pt;
+  grid-template-columns: 30mm 1fr;
+  gap: 2.5mm;
+  font-size: 8.9pt;
 }
 .skill-row b { color: var(--ink); font-weight: 600; }
 .skill-row span { color: var(--ink-soft); }
@@ -178,7 +187,7 @@ section > h2 {
 .lang span { font-size: 8.6pt; color: var(--muted); }
 
 /* ---------- print ---------- */
-@page { size: A4; margin: 11mm 0; }
+@page { size: A4; margin: 9mm 0; }
 @media print {
   .page { margin: 0; padding: 0 14mm; }
   .page-break { break-before: page; margin-top: 0; }
@@ -188,13 +197,14 @@ section > h2 {
 </style>
 </head>
 <body>
-<div class="page">
+
+<div class="page" lang="en">
 
   <header class="head">
     <img class="photo" src="assets/profile.jpg" alt="Goshgar Hasanov" />
     <div>
       <h1>Goshgar Hasanov</h1>
-      <p class="role">Python Developer | Backend &amp; AI</p>
+      <p class="role">Python &amp; Node.js Developer | Backend &amp; AI</p>
       <div class="contacts">
         <span><b>Phone</b> &nbsp;+994 55 486 99 21</span>
         <span><b>Email</b> &nbsp;<a href="mailto:goshgarhasanov321@gmail.com">goshgarhasanov321@gmail.com</a></span>
@@ -207,11 +217,7 @@ section > h2 {
 
   <section>
     <h2>Profile</h2>
-    <p class="lead">Python developer working as a freelancer since 2015. I build REST APIs with FastAPI and
-    Flask, work with PostgreSQL and Redis, and run long tasks in the background with Celery. I have
-    built Telegram bots that use OpenAI, Anthropic and Gemini models, face recognition systems with
-    OpenCV, and desktop tools with PyQt. I use AI coding tools in my daily work and always test and
-    review the code before delivery.</p>
+    <p class="lead">Backend developer with 10+ years of freelance experience in <b>Python</b> and <b>Node.js</b>. I take a product from the database design to a working release on my own: REST APIs (FastAPI, Express, NestJS), admin panels (Next.js), AI features (LLM, RAG, face recognition) and deployment with Docker on Linux. I use AI coding tools every day and test all code before delivery.</p>
   </section>
 
   <section>
@@ -221,13 +227,12 @@ section > h2 {
       <div>
         <div class="role-line">
           <h3>Freelance <span class="place">· Self-employed</span></h3>
-          <p class="what">Python Developer <span class="tag">Remote</span></p>
+          <p class="what">Python &amp; Node.js Developer <span class="tag">Remote</span></p>
         </div>
         <ul>
-          <li>Develop backend services, REST APIs and databases for client projects.</li>
-          <li>Add AI features to products: chatbots on LLM APIs, search over documents (RAG), image recognition.</li>
-          <li>Automate routine web tasks with Selenium and Playwright, such as data collection and form filling.</li>
-          <li>Build desktop tools with PyQt and Tkinter, and Telegram bots with python-telegram-bot.</li>
+          <li>Built 20+ projects: backend services, REST APIs, databases and admin panels.</li>
+          <li>AI in products: chatbots on 4 LLM providers, document search (RAG), face recognition.</li>
+          <li>Automation with Selenium and Playwright, desktop apps and Telegram bots.</li>
         </ul>
       </div>
     </article>
@@ -235,100 +240,153 @@ section > h2 {
 
   <section>
     <h2>Main Projects</h2>
-
-    <article class="proj">
-      <div class="proj-head">
-        <h3>LexAI, legal assistant bot <a href="https://github.com/goshgarhasanov/lexai-bot">github</a></h3>
-        <span class="stack">Python · Pinecone · OpenAI · Anthropic</span>
-      </div>
-      <ul>
-        <li>Telegram bot that answers questions about Azerbaijani law using the text of the laws (RAG with Pinecone).</li>
-        <li>Works with several LLM providers and switches to another one if a request fails. Accepts voice messages (Whisper).</li>
-      </ul>
+    <article class="proj one">
+      <div class="proj-head"><h3>LexAI, legal assistant bot <a href="https://github.com/goshgarhasanov/lexai-bot">github</a></h3><span class="stack">Python · Pinecone · OpenAI · Anthropic</span></div>
+      <p>Telegram bot that answers legal questions from the text of Azerbaijani laws (RAG). 4 LLM providers, voice input.</p>
     </article>
-
-    <article class="proj">
-      <div class="proj-head">
-        <h3>PDKS, staff attendance system</h3>
-        <span class="stack">FastAPI · OpenCV · SQLAlchemy · React</span>
-      </div>
-      <ul>
-        <li>Check-in by face, fingerprint, card or PIN for hospitals. Each entry is saved with a photo and a short video.</li>
-        <li>Face recognition with YuNet and SFace models, photo spoofing check, JWT login, database migrations, tests.</li>
-      </ul>
+    <article class="proj one">
+      <div class="proj-head"><h3>PDKS, staff attendance system</h3><span class="stack">FastAPI · OpenCV · SQLAlchemy · React</span></div>
+      <p>Hospital staff check-in in 5 ways (face, fingerprint, card, PIN, phone) with photo and video. 237 tests.</p>
     </article>
-
-    <article class="proj">
-      <div class="proj-head">
-        <h3>DefineBul, terrain analysis service</h3>
-        <span class="stack">FastAPI · Celery · Redis · NumPy · SciPy</span>
-      </div>
-      <ul>
-        <li>Finds unusual spots on the ground surface from elevation data and returns heat maps and Google Earth (KMZ) files.</li>
-        <li>Heavy calculations run as Celery tasks. The service runs in Docker.</li>
-      </ul>
+    <article class="proj one">
+      <div class="proj-head"><h3>BarKod AZ, POS and stock system</h3><span class="stack">Next.js · PostgreSQL · Prisma · Electron</span></div>
+      <p>Sales, stock, debts and Excel reports for shops. Barcode labels, DIGI scale sync, 70+ currencies, backups.</p>
     </article>
-
-    <article class="proj">
-      <div class="proj-head">
-        <h3>dronefind, face search on a drone</h3>
-        <span class="stack">OpenCV · Raspberry Pi</span>
-      </div>
-      <ul>
-        <li>Looks for given people in the drone camera image on a Raspberry Pi and saves the frame and time of each match.</li>
-      </ul>
+    <article class="proj one">
+      <div class="proj-head"><h3>SoftLab.Az, AI bot platform</h3><span class="stack">Node.js · Express · Prisma · grammY</span></div>
+      <p>Telegram bot with several AI services. Separate API (JWT), bot and Next.js admin panel.</p>
     </article>
-
-    <article class="proj">
-      <div class="proj-head">
-        <h3>Signatcha, handwriting stroke model</h3>
-        <span class="stack">PyTorch · U-Net</span>
-      </div>
-      <ul>
-        <li>Trained a U-Net model that traces pen strokes in handwriting images (F1 score 0.90), using generated training data.</li>
-      </ul>
+    <article class="proj one">
+      <div class="proj-head"><h3>DefineBul, terrain analysis service</h3><span class="stack">FastAPI · Celery · Redis · NumPy</span></div>
+      <p>Finds unusual spots on the ground from elevation data, returns heat maps and KMZ files. Jobs run in Celery.</p>
+    </article>
+    <article class="proj one">
+      <div class="proj-head"><h3>dronefind and Signatcha</h3><span class="stack">OpenCV · PyTorch · Raspberry Pi</span></div>
+      <p>Face search on a drone camera (Raspberry Pi). Trained a PyTorch U-Net for handwriting strokes (F1 0.90).</p>
     </article>
   </section>
 
   <section>
     <h2>Other Projects</h2>
-    <div class="more">
-      <div><b>Postaz</b>: desktop API client and test runner, an alternative to Postman. <i>Python, PySide6, SQLite</i></div>
-      <div><b>Elan Bot</b>: Telegram bot that watches Tap.az and Turbo.az and sends new listings that match the user's filters. <i>Python, scraping</i></div>
-      <div><b>Mailer</b>: web app for sending template emails with attachments and keeping a record of sent mail. <i>Flask, SQLite</i></div>
-      <div><b>PDF Editor</b>: desktop app to merge, split, annotate and watermark PDF files. <i>PyQt5, PyMuPDF</i></div>
-      <div><b>PixelForge Studio</b>: batch image converter, resizer and compressor with an Azerbaijani interface. <i>Python, CustomTkinter</i></div>
-      <div><b>Helpers</b>: utility library with the same API in Python, Java, Node.js, C#, PHP and C++. <i>open source</i></div>
-      <div><b>CVLAND.AZ</b>: CV builder in Telegram and on the web with AI text suggestions and online payment. <i>Node.js, OpenAI, MongoDB, Redis</i></div>
-      <div><b>BarKod AZ</b>: POS and stock system for shops, with barcode labels and scale integration. <i>Next.js, PostgreSQL, Prisma</i></div>
-      <div><b>BootAz, SysInspector</b>: bootable USB creator and hardware test tool for Windows and Linux. <i>C++, Qt 6</i></div>
-    </div>
+    <p class="other"><b>Postaz</b> (API client, PySide6) · <b>Elan Bot</b> (Tap.az and Turbo.az watcher) · <b>Mailer</b> (Flask) · <b>PDF Editor</b> (PyQt5) · <b>PixelForge Studio</b> (image converter) · <b>Buta</b> (NestJS, Next.js) · <b>Camera monitoring</b> (Node.js) · <b>CVLAND.AZ</b> (Node.js, OpenAI) · <b>BootAz</b> and <b>SysInspector</b> (C++, Qt 6)</p>
   </section>
 
   <section>
     <h2>Technical Skills</h2>
     <div class="skills">
-      <div class="skill-row"><b>Languages</b><span>Python (main), SQL, JavaScript, TypeScript</span></div>
-      <div class="skill-row"><b>Backend</b><span>FastAPI, Flask, SQLAlchemy, Alembic, Pydantic, Celery, REST API, JWT</span></div>
-      <div class="skill-row"><b>AI</b><span>OpenAI, Anthropic and Gemini APIs, RAG, Pinecone, Whisper, prompt writing</span></div>
-      <div class="skill-row"><b>ML and vision</b><span>PyTorch, OpenCV, ONNX, NumPy, SciPy, scikit-image</span></div>
-      <div class="skill-row"><b>Databases</b><span>PostgreSQL, SQLite, Redis</span></div>
-      <div class="skill-row"><b>Automation</b><span>Selenium, Playwright, web scraping, Telegram bots</span></div>
-      <div class="skill-row"><b>Desktop</b><span>PyQt5, PySide6, Tkinter, CustomTkinter</span></div>
-      <div class="skill-row"><b>Tools</b><span>Linux, Docker, Git, pytest, Nginx, Claude Code</span></div>
+      <div class="skill-row"><b>Languages</b><span>Python, JavaScript, TypeScript, SQL</span></div>
+      <div class="skill-row"><b>Python</b><span>FastAPI, Flask, SQLAlchemy, Alembic, Pydantic, Celery</span></div>
+      <div class="skill-row"><b>Node.js</b><span>Express, NestJS, Next.js, React, Prisma, Socket.io</span></div>
+      <div class="skill-row"><b>AI</b><span>OpenAI, Anthropic and Gemini APIs, RAG, Pinecone, Whisper</span></div>
+      <div class="skill-row"><b>ML and vision</b><span>PyTorch, OpenCV, ONNX, NumPy, SciPy</span></div>
+      <div class="skill-row"><b>Databases</b><span>PostgreSQL, MongoDB, SQLite, Redis</span></div>
+      <div class="skill-row"><b>DevOps and tools</b><span>Docker, Linux, Nginx, Git, pytest, Selenium, Playwright, Claude Code</span></div>
     </div>
   </section>
 
-  <div class="two">
   <section>
-    <h2>Education</h2>
-    <p class="edu"><b>Sumgait State University</b>, 2015 – 2019<br><span>Bachelor, Power Machinery Engineering</span></p>
+    <h2>Education and Languages</h2>
+    <div class="facts">
+      <div><b>Education</b>Bachelor, Power Machinery Engineering, Sumgait State University, 2015 – 2019</div>
+      <div><b>Languages</b>Azerbaijani (native), Turkish (C1, advanced), English (B1, intermediate)</div>
+    </div>
   </section>
+
+</div>
+
+<div class="page" lang="az">
+
+  <header class="head">
+    <img class="photo" src="assets/profile.jpg" alt="Goshgar Hasanov" />
+    <div>
+      <h1>Goshgar Hasanov</h1>
+      <p class="role">Python və Node.js Developer | Backend və Süni İntellekt</p>
+      <div class="contacts">
+        <span><b>Telefon</b> &nbsp;+994 55 486 99 21</span>
+        <span><b>E-poçt</b> &nbsp;<a href="mailto:goshgarhasanov321@gmail.com">goshgarhasanov321@gmail.com</a></span>
+        <span><b>Ünvan</b> &nbsp;Bakı, Azərbaycan</span>
+        <span><b>GitHub</b> &nbsp;<a href="https://github.com/goshgarhasanov">github.com/goshgarhasanov</a></span>
+        <span><b>Sayt</b> &nbsp;<a href="https://goshgarhasanov.github.io/">goshgarhasanov.github.io</a></span>
+      </div>
+    </div>
+  </header>
+
   <section>
-    <h2>Languages</h2>
-    <p class="edu"><b>Azerbaijani</b>: native &nbsp;·&nbsp; <b>Turkish</b>: C1<br><b>English</b>: B1 (intermediate)</p>
+    <h2>Profil</h2>
+    <p class="lead"><b>Python</b> və <b>Node.js</b> üzrə 10 ildən artıq frilans təcrübəsi olan backend developerəm. Məhsulu bazanın qurulmasından işlək versiyaya qədər təkbaşına hazırlayıram: REST API-lər (FastAPI, Express, NestJS), admin panellər (Next.js), AI funksiyaları (LLM, RAG, üz tanıma) və Docker ilə yerləşdirmə. Hər gün AI kod alətlərindən istifadə edirəm, kodu təhvil verməzdən əvvəl test edirəm.</p>
   </section>
-  </div>
+
+  <section>
+    <h2>İş təcrübəsi</h2>
+    <article class="entry">
+      <div class="when">2015 – İndiyədək</div>
+      <div>
+        <div class="role-line">
+          <h3>Frilans <span class="place">· Fərdi</span></h3>
+          <p class="what">Python və Node.js Developer <span class="tag">Uzaqdan</span></p>
+        </div>
+        <ul>
+          <li>20-dən çox layihə hazırlamışam: backend servisləri, REST API-lər, bazalar, admin panellər.</li>
+          <li>Məhsullarda AI: 4 LLM provayderi ilə çatbotlar, sənəd axtarışı (RAG), üz tanıma.</li>
+          <li>Selenium və Playwright ilə avtomatlaşdırma, masaüstü proqramlar, Telegram botları.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Əsas layihələr</h2>
+    <article class="proj one">
+      <div class="proj-head"><h3>LexAI, hüquq köməkçisi bot <a href="https://github.com/goshgarhasanov/lexai-bot">github</a></h3><span class="stack">Python · Pinecone · OpenAI · Anthropic</span></div>
+      <p>Hüquqi suallara Azərbaycan qanunlarının mətni ilə cavab verən Telegram botu (RAG). 4 LLM, səsli mesaj.</p>
+    </article>
+    <article class="proj one">
+      <div class="proj-head"><h3>PDKS, işçi giriş-çıxış sistemi</h3><span class="stack">FastAPI · OpenCV · SQLAlchemy · React</span></div>
+      <p>Xəstəxana işçiləri üçün 5 üsulla giriş (üz, barmaq izi, kart, PIN, telefon), foto və video ilə. 237 test.</p>
+    </article>
+    <article class="proj one">
+      <div class="proj-head"><h3>BarKod AZ, POS və anbar sistemi</h3><span class="stack">Next.js · PostgreSQL · Prisma · Electron</span></div>
+      <p>Mağazalar üçün satış, anbar, borclar, Excel hesabatları. Barkod etiketi, DIGI tərəzi, 70+ valyuta, ehtiyat nüsxə.</p>
+    </article>
+    <article class="proj one">
+      <div class="proj-head"><h3>SoftLab.Az, AI bot platforması</h3><span class="stack">Node.js · Express · Prisma · grammY</span></div>
+      <p>Bir neçə AI xidməti olan Telegram botu. Ayrı API (JWT), bot və Next.js admin panel.</p>
+    </article>
+    <article class="proj one">
+      <div class="proj-head"><h3>DefineBul, ərazi analizi xidməti</h3><span class="stack">FastAPI · Celery · Redis · NumPy</span></div>
+      <p>Hündürlük məlumatlarından qeyri-adi nöqtələri tapır, istilik xəritəsi və KMZ verir. Celery ilə işləyir.</p>
+    </article>
+    <article class="proj one">
+      <div class="proj-head"><h3>dronefind və Signatcha</h3><span class="stack">OpenCV · PyTorch · Raspberry Pi</span></div>
+      <p>Dron kamerasında üz axtarışı (Raspberry Pi). Əl yazısı üçün PyTorch U-Net modeli (F1 0.90).</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>Digər layihələr</h2>
+    <p class="other"><b>Postaz</b> (API müştərisi, PySide6) · <b>Elan Bot</b> (Tap.az və Turbo.az izləyicisi) · <b>Mailer</b> (Flask) · <b>PDF Editor</b> (PyQt5) · <b>PixelForge Studio</b> (şəkil çevirici) · <b>Buta</b> (NestJS, Next.js) · <b>Kamera izləmə sistemi</b> (Node.js) · <b>CVLAND.AZ</b> (Node.js, OpenAI) · <b>BootAz</b> və <b>SysInspector</b> (C++, Qt 6)</p>
+  </section>
+
+  <section>
+    <h2>Texniki bacarıqlar</h2>
+    <div class="skills">
+      <div class="skill-row"><b>Proqram dilləri</b><span>Python, JavaScript, TypeScript, SQL</span></div>
+      <div class="skill-row"><b>Python</b><span>FastAPI, Flask, SQLAlchemy, Alembic, Pydantic, Celery</span></div>
+      <div class="skill-row"><b>Node.js</b><span>Express, NestJS, Next.js, React, Prisma, Socket.io</span></div>
+      <div class="skill-row"><b>Süni intellekt</b><span>OpenAI, Anthropic və Gemini API-ləri, RAG, Pinecone, Whisper</span></div>
+      <div class="skill-row"><b>ML və görüntü</b><span>PyTorch, OpenCV, ONNX, NumPy, SciPy</span></div>
+      <div class="skill-row"><b>Verilənlər bazası</b><span>PostgreSQL, MongoDB, SQLite, Redis</span></div>
+      <div class="skill-row"><b>DevOps və alətlər</b><span>Docker, Linux, Nginx, Git, pytest, Selenium, Playwright, Claude Code</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Təhsil və dillər</h2>
+    <div class="facts">
+      <div><b>Təhsil</b>Bakalavr, energetika maşınqayırması mühəndisliyi, Sumqayıt Dövlət Universiteti, 2015 – 2019</div>
+      <div><b>Dillər</b>Azərbaycan dili (ana dili), türk dili (C1, yüksək), ingilis dili (B1, orta)</div>
+    </div>
+  </section>
 
 </div>
 </body>
