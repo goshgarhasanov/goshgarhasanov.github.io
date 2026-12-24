@@ -80,7 +80,7 @@ a { color: var(--accent); text-decoration: none; }
 .contacts a { color: var(--accent); text-decoration: none; }
 
 /* ---------- sections ---------- */
-section { margin-top: 3mm; }
+section { margin-top: 2.6mm; }
 section > h2 {
   font-size: 8.4pt;
   font-weight: 700;
@@ -161,7 +161,7 @@ section > h2 {
 .facts b { color: var(--ink); font-weight: 600; display: inline-block; min-width: 24mm; }
 
 /* ---------- skills ---------- */
-.skills { display: grid; gap: .7mm; }
+.skills { display: grid; gap: .4mm; }
 .skill-row {
   break-inside: avoid;
   display: grid;
@@ -187,7 +187,7 @@ section > h2 {
 .lang span { font-size: 8.6pt; color: var(--muted); }
 
 /* ---------- print ---------- */
-@page { size: A4; margin: 9mm 0; }
+@page { size: A4; margin: 8mm 0 7mm; }
 @media print {
   .page { margin: 0; padding: 0 14mm; }
   .page-break { break-before: page; margin-top: 0; }
@@ -274,13 +274,14 @@ section > h2 {
   <section>
     <h2>Technical Skills</h2>
     <div class="skills">
-      <div class="skill-row"><b>Languages</b><span>Python, JavaScript, TypeScript, SQL</span></div>
       <div class="skill-row"><b>Python</b><span>FastAPI, Flask, SQLAlchemy, Alembic, Pydantic, Celery</span></div>
-      <div class="skill-row"><b>Node.js</b><span>Express, NestJS, Next.js, React, Prisma, Socket.io</span></div>
+      <div class="skill-row"><b>Node.js</b><span>JavaScript, TypeScript, Express, NestJS, Next.js, React, Prisma, Socket.io</span></div>
       <div class="skill-row"><b>AI</b><span>OpenAI, Anthropic and Gemini APIs, RAG, Pinecone, Whisper</span></div>
       <div class="skill-row"><b>ML and vision</b><span>PyTorch, OpenCV, ONNX, NumPy, SciPy</span></div>
-      <div class="skill-row"><b>Databases</b><span>PostgreSQL, MongoDB, SQLite, Redis</span></div>
+      <div class="skill-row"><b>Databases</b><span>SQL, PostgreSQL, MongoDB, SQLite, Redis</span></div>
       <div class="skill-row"><b>DevOps and tools</b><span>Docker, Linux, Nginx, Git, pytest, Selenium, Playwright, Claude Code</span></div>
+      <div class="skill-row"><b>Help Desk</b><span>User support, Windows and Linux setup, hardware diagnostics, printers and POS devices</span></div>
+      <div class="skill-row"><b>Networking</b><span>TCP/IP, DNS, DHCP, LAN and Wi-Fi setup, routers, IP cameras (ONVIF)</span></div>
     </div>
   </section>
 
@@ -370,13 +371,14 @@ section > h2 {
   <section>
     <h2>Texniki bacarıqlar</h2>
     <div class="skills">
-      <div class="skill-row"><b>Proqram dilləri</b><span>Python, JavaScript, TypeScript, SQL</span></div>
       <div class="skill-row"><b>Python</b><span>FastAPI, Flask, SQLAlchemy, Alembic, Pydantic, Celery</span></div>
-      <div class="skill-row"><b>Node.js</b><span>Express, NestJS, Next.js, React, Prisma, Socket.io</span></div>
+      <div class="skill-row"><b>Node.js</b><span>JavaScript, TypeScript, Express, NestJS, Next.js, React, Prisma, Socket.io</span></div>
       <div class="skill-row"><b>Süni intellekt</b><span>OpenAI, Anthropic və Gemini API-ləri, RAG, Pinecone, Whisper</span></div>
       <div class="skill-row"><b>ML və görüntü</b><span>PyTorch, OpenCV, ONNX, NumPy, SciPy</span></div>
-      <div class="skill-row"><b>Verilənlər bazası</b><span>PostgreSQL, MongoDB, SQLite, Redis</span></div>
+      <div class="skill-row"><b>Verilənlər bazası</b><span>SQL, PostgreSQL, MongoDB, SQLite, Redis</span></div>
       <div class="skill-row"><b>DevOps və alətlər</b><span>Docker, Linux, Nginx, Git, pytest, Selenium, Playwright, Claude Code</span></div>
+      <div class="skill-row"><b>Help Desk</b><span>İstifadəçi dəstəyi, Windows və Linux quraşdırılması, avadanlıq diaqnostikası, printer və POS cihazları</span></div>
+      <div class="skill-row"><b>Şəbəkə</b><span>TCP/IP, DNS, DHCP, LAN və Wi-Fi qurulması, routerlər, IP kameralar (ONVIF)</span></div>
     </div>
   </section>
 

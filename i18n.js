@@ -34,6 +34,7 @@ window.I18N = {
     "skills.g.db": "Databases",
     "skills.g.devops": "DevOps & Tools",
     "skills.g.desktop": "Desktop & Mobile",
+    "skills.g.network": "Help Desk & Networking",
 
     "expertise.title": "What I do",
     "card.frontend.title": "Frontend",
@@ -118,6 +119,7 @@ window.I18N = {
     "skills.g.db": "Verilənlər bazası",
     "skills.g.devops": "DevOps və alətlər",
     "skills.g.desktop": "Masaüstü və Mobil",
+    "skills.g.network": "Help Desk və Şəbəkə",
 
     "expertise.title": "Nə işlə məşğulam",
     "card.frontend.title": "Frontend",
@@ -202,6 +204,7 @@ window.I18N = {
     "skills.g.db": "Базы данных",
     "skills.g.devops": "DevOps и инструменты",
     "skills.g.desktop": "Десктоп и мобильные",
+    "skills.g.network": "Help Desk и сети",
 
     "expertise.title": "Чем я занимаюсь",
     "card.frontend.title": "Фронтенд",
@@ -286,6 +289,7 @@ window.I18N = {
     "skills.g.db": "Veritabanları",
     "skills.g.devops": "DevOps ve Araçlar",
     "skills.g.desktop": "Masaüstü ve Mobil",
+    "skills.g.network": "Help Desk ve Ağ",
 
     "expertise.title": "Ne yapıyorum",
     "card.frontend.title": "Frontend",
