@@ -3,14 +3,14 @@ window.I18N = {
     "a11y.skip": "Skip to content",
 
     "hero.role": "Python Developer — Backend & AI",
-    "hero.tagline": "Python developer building backend products end to end: FastAPI services, Celery/Redis jobs, and AI features on top: LLM integration with RAG and computer vision with OpenCV.",
+    "hero.tagline": "Python developer. I build backend services with FastAPI and add AI features to them: chatbots on LLM APIs and face recognition with OpenCV.",
     "hero.cta.contact": "Get in touch",
     "hero.cta.cv": "Download CV",
     "contact.location": "Baku, Azerbaijan",
 
     "about.title": "Profile",
     "about.p1": "I am a Python developer from Azerbaijan. My focus is backend development and applied AI: APIs with FastAPI, background jobs, databases, and AI features such as LLM assistants with retrieval (RAG) and face recognition with OpenCV.",
-    "about.p2": "I work AI-first: I use AI coding assistants every day to move fast, and I keep the result reliable with tests, code review and clear structure. I studied at Sumgait State University (2015–2019).",
+    "about.p2": "I use AI coding tools in my daily work and always test and review the code before delivery. I studied at Sumgait State University (2015–2019).",
 
     "stats.projects": "shipped projects",
     "stats.langs": "spoken languages",
@@ -87,14 +87,14 @@ window.I18N = {
     "a11y.skip": "Məzmuna keç",
 
     "hero.role": "Python Developer — Backend və Süni İntellekt",
-    "hero.tagline": "Backend məhsullarını əvvəldən sona quran Python developerəm: FastAPI servisləri, Celery/Redis tapşırıqları və onların üzərində süni intellekt: RAG ilə LLM inteqrasiyası və OpenCV ilə kompüter görməsi.",
+    "hero.tagline": "Python developerəm. FastAPI ilə backend servisləri yazıram və onlara AI funksiyaları əlavə edirəm: LLM əsaslı çatbotlar və OpenCV ilə üz tanıma.",
     "hero.cta.contact": "Əlaqə saxla",
     "hero.cta.cv": "CV-ni yüklə",
     "contact.location": "Bakı, Azərbaycan",
 
     "about.title": "Haqqımda",
     "about.p1": "Azərbaycandan Python developerəm. Əsas sahəm backend və tətbiqi süni intellektdir: FastAPI ilə API-lər, fon tapşırıqları, verilənlər bazaları, həmçinin RAG əsaslı LLM köməkçiləri və OpenCV ilə üz tanıma kimi AI funksiyaları.",
-    "about.p2": "AI-first işləyirəm: sürətli irəliləmək üçün hər gün AI kod köməkçilərindən istifadə edirəm, nəticənin etibarlı olmasını isə testlər, kod review və aydın struktur ilə təmin edirəm. 2015–2019-cu illərdə Sumqayıt Dövlət Universitetində oxumuşam.",
+    "about.p2": "Gündəlik işimdə AI kod alətlərindən istifadə edirəm və kodu təhvil verməzdən əvvəl həmişə test edib yoxlayıram. 2015–2019-cu illərdə Sumqayıt Dövlət Universitetində oxumuşam.",
 
     "stats.projects": "təhvil verilmiş layihə",
     "stats.langs": "danışdığım dil",
@@ -171,14 +171,14 @@ window.I18N = {
     "a11y.skip": "Перейти к содержимому",
 
     "hero.role": "Python-разработчик — бэкенд и ИИ",
-    "hero.tagline": "Python-разработчик, который делает бэкенд-продукты от начала до конца: сервисы на FastAPI, фоновые задачи на Celery/Redis и ИИ-функции поверх них — интеграция LLM с RAG и компьютерное зрение на OpenCV.",
+    "hero.tagline": "Python-разработчик. Пишу бэкенд-сервисы на FastAPI и добавляю в них ИИ-функции: чат-боты на LLM и распознавание лиц на OpenCV.",
     "hero.cta.contact": "Связаться",
     "hero.cta.cv": "Скачать CV",
     "contact.location": "Баку, Азербайджан",
 
     "about.title": "О себе",
     "about.p1": "Я Python-разработчик из Азербайджана. Основное направление — бэкенд и прикладной ИИ: API на FastAPI, фоновые задачи, базы данных, а также ИИ-функции: LLM-ассистенты с поиском по базе знаний (RAG) и распознавание лиц на OpenCV.",
-    "about.p2": "Работаю в подходе AI-first: каждый день использую ИИ-ассистентов для кода, чтобы двигаться быстрее, а надёжность результата обеспечиваю тестами, код-ревью и понятной структурой. Учился в Сумгаитском государственном университете (2015–2019).",
+    "about.p2": "В работе использую ИИ-инструменты для кода и всегда тестирую и проверяю код перед сдачей. Учился в Сумгаитском государственном университете (2015–2019).",
 
     "stats.projects": "сданных проектов",
     "stats.langs": "языка, на которых говорю",
@@ -255,14 +255,14 @@ window.I18N = {
     "a11y.skip": "İçeriğe geç",
 
     "hero.role": "Python Developer — Backend ve Yapay Zekâ",
-    "hero.tagline": "Backend ürünlerini baştan sona geliştiren bir Python developer'ım: FastAPI servisleri, Celery/Redis işleri ve bunların üzerinde yapay zekâ: RAG ile LLM entegrasyonu ve OpenCV ile bilgisayarlı görü.",
+    "hero.tagline": "Python developer'ım. FastAPI ile backend servisleri yazıyor, bunlara AI özellikleri ekliyorum: LLM tabanlı sohbet botları ve OpenCV ile yüz tanıma.",
     "hero.cta.contact": "İletişime geç",
     "hero.cta.cv": "CV indir",
     "contact.location": "Bakü, Azerbaycan",
 
     "about.title": "Hakkımda",
     "about.p1": "Azerbaycanlı bir Python developer'ım. Odak alanım backend ve uygulamalı yapay zekâ: FastAPI ile API'ler, arka plan işleri, veritabanları ve RAG tabanlı LLM asistanları, OpenCV ile yüz tanıma gibi AI özellikleri.",
-    "about.p2": "AI-first çalışıyorum: hızlı ilerlemek için her gün AI kod asistanları kullanıyorum, sonucun güvenilir olmasını ise testler, kod incelemesi ve net bir yapıyla sağlıyorum. 2015–2019 arasında Sumgayıt Devlet Üniversitesi'nde okudum.",
+    "about.p2": "Günlük işimde AI kod araçlarını kullanıyorum ve kodu teslim etmeden önce her zaman test edip kontrol ediyorum. 2015–2019 arasında Sumgayıt Devlet Üniversitesi'nde okudum.",
 
     "stats.projects": "teslim edilmiş proje",
     "stats.langs": "konuştuğum dil",
